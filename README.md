@@ -1,4 +1,4 @@
-# OpenCheps
+# OpenCheps, For apk
 
 ![CI](https://github.com/Sethdsai/opencheps/actions/workflows/android.yml/badge.svg)
 
